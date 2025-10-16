@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36518.9 d17.14
+VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fila", "Fila\Fila.csproj", "{7CD50296-BA5C-4515-83AE-2E604513F328}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AtendimentoBanco", "AtendimentoBanco\AtendimentoBanco.csproj", "{F4994685-6B82-451E-A0A3-2619CE6DF8AF}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{7CD50296-BA5C-4515-83AE-2E604513F328}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7CD50296-BA5C-4515-83AE-2E604513F328}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7CD50296-BA5C-4515-83AE-2E604513F328}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4994685-6B82-451E-A0A3-2619CE6DF8AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4994685-6B82-451E-A0A3-2619CE6DF8AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4994685-6B82-451E-A0A3-2619CE6DF8AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4994685-6B82-451E-A0A3-2619CE6DF8AF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

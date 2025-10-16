@@ -17,8 +17,8 @@ namespace Fila
 
         public void CriarFila()
         {
-            Pessoa Head = null;
-            Pessoa Tail = Head;
+            this.Head = null;
+            this.Tail = Head;
         }
         
         public bool FilaVazia()
@@ -39,7 +39,7 @@ namespace Fila
             else
             {
                 Tail.Proximo = elemento;
-                Head = elemento;
+                Tail = elemento;
             }
         }
 
@@ -61,7 +61,7 @@ namespace Fila
         public int TamanhoFila()
         {
 
-            if (!FilaVazia())
+            if (FilaVazia())
                 return 0;
             else
             {
