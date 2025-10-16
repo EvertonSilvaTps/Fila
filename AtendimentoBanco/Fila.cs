@@ -14,6 +14,8 @@ namespace AtendimentoBanco
 
         public void Enfileirar(Cliente elemento)  // Inserir cliente
         {
+            elemento.Proximo = null;
+
             if (Vazia())
             {
                 Head = elemento;
